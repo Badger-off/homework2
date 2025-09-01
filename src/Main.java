@@ -8,10 +8,14 @@ public class Main {
         short potat = 2;
         int normal = 3;
         long johnson = 4L;
+        float raft = 5.0f;
+        double down = 6.5;
         System.out.println("Значение переменной smol с типом byte равно " + smol);
         System.out.println("Значение переменной potat с типом short равно " + potat);
         System.out.println("Значение переменной normal с типом int равно " + normal);
         System.out.println("Значение переменной johnson с типом long равно " + johnson);
+        System.out.println("Значение переменной raft с типом float равно " + raft);
+        System.out.println("Значение переменной down с типом double равно " + down);
 
         // задача 2
         float number1 = 27.12f;
@@ -38,16 +42,25 @@ public class Main {
         System.out.println("На каждого ученика рассчитано " + paperPerSudent + " листов бумаги");
 
         // задача 4
-        byte machineEfficiency = 16 / 2;
-        System.out.println("За 20 минут машина произвела " + machineEfficiency * 20 + " штук бутылок");
-        System.out.println("За сутки машина произвела " + machineEfficiency * 60 * 24 + " штук бутылок");
-        System.out.println("За 3 дня машина произвела " + machineEfficiency * 60 * 72 + " штук бутылок");
-        System.out.println("За месяц машина произвела " + machineEfficiency * 60 * 24 * 30 + " штук бутылок");
+        byte bottlesIn2Minutes = 16;
+        byte minutes = 2;
+        int bottlesPerMinute = bottlesIn2Minutes / minutes;
+        int bottlesIn20 = bottlesPerMinute * 20;
+        int bottlesPerDay = bottlesPerMinute * 60 * 24;
+        int bottlesIn3Days = bottlesPerDay * 3;
+        int bottlesPerMonth = bottlesPerDay * 30;
+        System.out.println("За 20 минут машина произвела " + bottlesIn20 + " штук бутылок");
+        System.out.println("За сутки машина произвела " + bottlesPerDay + " штук бутылок");
+        System.out.println("За 3 дня машина произвела " + bottlesIn3Days + " штук бутылок");
+        System.out.println("За месяц машина произвела " + bottlesPerMonth + " штук бутылок");
 
         // задача 5
-        byte classrooms = 120 / 6;
-        int whitePaint = classrooms * 2;
-        int brownPaint = classrooms * 4;
+        byte buckets = 120;
+        byte whiteBucketsPerClassroom = 2;
+        byte brownBucketsPerClassroom = 4;
+        int classrooms = buckets / (whiteBucketsPerClassroom + brownBucketsPerClassroom);
+        int whitePaint = classrooms * whiteBucketsPerClassroom;
+        int brownPaint = classrooms * brownBucketsPerClassroom;
         System.out.println("В школе, где " + classrooms + " классов, нужно " + whitePaint + " банок белой краски и " + brownPaint + " банок коричневой краски");
 
         // задача 6
@@ -59,9 +72,12 @@ public class Main {
         System.out.println("Вес спортзавтрака равен " + nutritionWeight + "кг");
 
         // задача 7
-        short minimumWeightLoss = 7 * 1000 / 250;
-        short maximumWeightLoss = 7 * 1000 / 500;
-        System.out.println("Спортсмену понадобится " + minimumWeightLoss + " дней, чтобы потерять 7кг по 250 грамм в день или " + maximumWeightLoss + " дней по 500 грамм в день");
+        short totalWeightLoss = 7 * 1000;
+        short minimumWeightLoss = 250;
+        short maximumWeightLoss = 500;
+        int minimumWeightLossDays = totalWeightLoss / minimumWeightLoss;
+        int maximumWeightLossDays = totalWeightLoss / maximumWeightLoss;
+        System.out.println("Спортсмену понадобится " + minimumWeightLossDays + " дней, чтобы потерять 7кг по 250 грамм в день или " + maximumWeightLossDays + " дней по 500 грамм в день");
 
         // задача 8
         int mashaSalary = 67760;
